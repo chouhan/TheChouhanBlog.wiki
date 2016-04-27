@@ -1,8 +1,8 @@
-How to run ant in debug mode?
+**How to run ant in debug mode?**
 
 open terminal/command line cd to the directory where build.xml exists ant -debug
 
-To run in verbose mode
+To run in **verbose mode**
 
 ant -v
 
@@ -10,8 +10,8 @@ or
 
 ant -verbose
 
-To enable logging on build.xml using record
+To **enable logging** on build.xml using record
 
-To enable diagnosting
+To **enable diagnosting**
 
 ant -diagnostics
