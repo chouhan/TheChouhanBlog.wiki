@@ -1,6 +1,6 @@
 Git Commands I used do far..
 
-git status
+  *  git status
   *  git reset --hard
   *  git clean -df
   *  git status
