@@ -1,3 +1,5 @@
-*    [ANT](https://github.com/chouhan/TheChouhanBlog/wiki/ANT)
+*    [Ant](https://github.com/chouhan/TheChouhanBlog/wiki/ANT)
 
-*    [MAVEN](https://github.com/chouhan/TheChouhanBlog/wiki/MAVEN)
+*    [Maven](https://github.com/chouhan/TheChouhanBlog/wiki/MAVEN)
+
+*    [Git](https://github.com/chouhan/TheChouhanBlog/wiki/Git)
