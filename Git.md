@@ -1,4 +1,4 @@
-Git Commands I used do far..
+Git Commands I used so far..
 
   *  git status
   *  git reset --hard
