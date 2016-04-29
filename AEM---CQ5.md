@@ -44,7 +44,9 @@ Users/Groups/Permissions: http://docs.adobe.com/docs/en/cq/current/administering
 
 *  From Adobe: https://helpx.adobe.com/experience-manager/kb/aem6-available-hotfixes.html
 
-**Adobe Recommendation for AEM instances deployment:**
+---
+
+## **Adobe Recommendation for AEM instances deployment:**
 
 **Dispatcher/Web server tier**
 
