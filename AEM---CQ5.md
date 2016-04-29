@@ -1,8 +1,21 @@
 **Resource URL's**
 
-**Setup:**
+**Types of Content Management Systems**
+
+*  https://www.cmscritic.com/directory/cms/
+
+**AEM Setup:**
 
 *  Intellij: https://docs.adobe.com/content/docs/en/cq/5-6-1/developing/developmenttools/howto-develop-aem-projects-with-intellij.html
+
+* Maven: https://docs.adobe.com/content/docs/en/cq/5-6-1/developing/developmenttools/how-to-build-aem-projects-using-apache-maven.html
+
+**AEM Samples**
+
+*  Samples: 
+    * https://github.com/Adobe-Consulting-Services
+    * https://github.com/davidjgonzalez
+*  Adobe: http://adobe-consulting-services.github.io/acs-aem-samples/
 
 **Publisher:**
 
@@ -44,9 +57,54 @@ Users/Groups/Permissions: http://docs.adobe.com/docs/en/cq/current/administering
 
 *  From Adobe: https://helpx.adobe.com/experience-manager/kb/aem6-available-hotfixes.html
 
+**Official Adobe Experience Manager documentation**
+http://docs.adobe.com/docs/en/cq/current.html
+
+**A quick reference for things I tend to look up a lot:**
+http://aemcasts.com/qr.html
+
+**A variety of samples (They should be mostly relevant for 5.x)**
+https://github.com/davidjgonzalez/com.activecq.samples/tree/master/core/src/main/java/com/activecq/samples
+
+**Mapping domains to JCR locations**
+http://helpx.adobe.com/experience-manager/kb/HowToMapDomains.html
+
+**Sling Servlets**
+
+* http://sling.apache.org/documentation/the-sling-engine/servlets.html
+* http://dev.day.com/content/ddc/blog/2008/07/cheatsheet.html
+
+**Query Builder**
+
+* Lots of example and how to use the HTTP and Java APIs: http://dev.day.com/docs/en/cq/current/dam/customizing_and_extendingcq5dam/query_builder.html
+
+* Click through the various PredicateEvaluators to see the support OOTB functions: http://dev.day.com/docs/en/cq/current/javadoc/com/day/cq/search/eval/PredicateEvaluator.html
+
+* Query Builder Debugger: http://wcms-auth-dev-1.gir.services.gs.com/libs/cq/search/content/querydebug.html
+
+* Search documentation: http://docs.adobe.com/docs/en/cq/current/core/developing/searching_in_crx.html
+
+**Storage**
+
+* Details on compaction, etc: http://docs.adobe.com/docs/en/aem/6-0/deploy/upgrade/microkernels-in-aem-6-0.html
+
 ---
 
-## **Adobe Recommendation for AEM instances deployment:**
+**AEM Console**
+
+* Main Admin Page: Create Projects, Sites, Publications, etc., "/projects.html"
+* Crx de: AEM Web Based IDE "/crx/de/index.jsp"
+* Bundles: Gives the list the bundles installed in AEM, we could verify that the current status of bundle, the version of the bundle etc. "/system/console/bundles"
+* Components: Gives the list of built in and user defined components. "/system/console/components"
+* Configuration Manager: The AEM configurations including purging scheduler, request filter etc. "/system/console/configMgr"
+* Authentication Modules: The firms LoginModule should have highest ranking with SUFFICIENT flag. "/system/console/status-jaas"
+* JCR Report Root: Document should be found based on the publication date directory "/crx/de/index.jsp#/content/research/en/reports"
+* Broad Dissemination Root: The node stores the document guid waiting for replication to publishers. "/crx/de/index.jsp#/var/broadDissemination"
+* Replication Queue: The message waiting in replication queue from author to publisher. "/etc/replication/agents.author.html"
+
+---
+
+**Adobe Recommendation for AEM instances deployment:**
 
 **Dispatcher/Web server tier**
 
