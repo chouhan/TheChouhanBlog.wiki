@@ -39,3 +39,38 @@ Users/Groups/Permissions: http://docs.adobe.com/docs/en/cq/current/administering
 **Multi Site Manager:**
 
 *  Adobe MSM and Translation Best Practices (PDF): http://dev.day.com/content/ddc/en/gems/msm-and-translation--best-practices/_jcr_content/par/download/file.res/20130731_Adobe_MSM%20and%20Translation_Best%20Practices.pdf
+
+**AEM HotFixes:**
+
+*  From Adobe: https://helpx.adobe.com/experience-manager/kb/aem6-available-hotfixes.html
+
+**Adobe Recommendation for AEM instances deployment:**
+
+**Dispatcher/Web server tier**
+
+*  Same as the publisher
+
+**Publish tier (Per formula)**
+
+*  4 Cores @ 3Ghz+
+   * If we use the Skybridge encryption mechanism, R/W operations will be more CPU intensive, so we may need more cores.
+*  4GB Heap (8GB+ total)
+*  Disk Size: TBD based on # of each asset size
+
+**Author tier (General author sizing)**
+
+*  Each Author Server 8-12 Cores @ 3Ghz+
+*  Author scales well up to ~12 CPUs
+*  1 x Master
+*  1 or more x Slave
+*  Depending on author traffic # of cores may be scaled back
+*  4-8GB Heap (depending on DAM behavior)
+*  Is faster IO is limited (ex. SSD), use on Author over Publish
+*  5.6.x Authors scales vertically; Or require offloading to other non-clustered satellite Author servers.
+
+**Storage Technology**
+
+*  Local disks in Raid1 or Raid10; prefer SAS over SATA
+*  If local disks are not possible; SAN using iSCSI or FiberChannel
+   * Avoid NFS and CIFS
+   * Most adobe customers use EBS on AWS and this offers sufficient performance. A few that have specific needs wrt to IO latency, use either SSD or IOPS
