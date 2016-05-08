@@ -20,7 +20,7 @@
 **Publisher:**
 
 *  Security checklist before going live: http://docs.adobe.com/docs/en/aem/6-0/administer/security/security-checklist.html
-Enable cache flush to the dispatcher over SSL: http://dev.day.com/docs/en/cq/current/deploying/config-ssl.html#Configure%20Replication%20Agents%20to%20Use%20Secure%20URLs
+*  Enable cache flush to the dispatcher over SSL: http://dev.day.com/docs/en/cq/current/deploying/config-ssl.html#Configure%20Replication%20Agents%20to%20Use%20Secure%20URLs
 *  Enable Single Sign On (GSSSO): http://docs.adobe.com/docs/en/cq/current/deploying/single_sign_on.html
 Somebody's useful list of AEM bookmarks: http://aemtips.blogspot.com/2013/05/my-huge-list-of-aem-bookmarks.html
 
